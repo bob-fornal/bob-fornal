@@ -1,0 +1,45 @@
+{
+  "username": "bob-fornal",
+  "name": "Bob Fornal",
+  "roles": [
+    "Senior Solutions Engineer II",
+    "AI-focused engineer",
+    "Testing & mentoring advocate",
+    "Speaker. Builder. Always learning."
+  ],
+  "location": "Columbus, Ohio",
+  "college": "University of Dayton",
+  "learning": "Learning: Copilot and Claude",
+  "about": [
+    ["Hey Bob. What do you build?", "I am currently working on a CMS to track people and companies with Copilot and Claude."],
+    ["What makes good software?", "Thoughtful interfaces. Tested code. Shared knowledge."],
+    ["What happens beyond the editor?", "Speaking, mentoring & writing things down."],
+    ["What keeps you moving?", "Learning, personal growth & a little curiosity."]
+  ],
+  "tech_rings": [
+    {"title": "INTERFACES / core, frameworks & Copilot", "tools": ["html5", "css3", "sass", "javascript", "typescript", "svg", "angular", "react", "vuedotjs", "ionic", "nodedotjs", "jquery", "githubcopilot"]},
+    {"title": "CRAFT / testing, delivery & Claude", "tools": ["jasmine", "jest", "testinglibrary", "cypress", "playwright", "vitest", "git", "github", "npm", "gulp", "grunt", "jenkins", "claude"]},
+    {"title": "WORKBENCH / agentic AI & ecosystem", "tools": ["docker", "linux", "visualstudiocode", "figma", "webpack", "vite", "babel", "eslint", "prettier", "python", "cloudflare", "amazonaws", "agenticai"]}
+  ],
+  "projects": [
+    {"name": "reggie-docs", "description": "Turn documented template literals into clean, ready-to-use regular expressions.", "language": "JavaScript", "tech": ["javascript", "npm"], "url": "https://github.com/bob-fornal/reggie-docs"},
+    {"name": "escape-button", "description": "Privacy-minded navigation tools and a quick escape to a neutral page.", "language": "JavaScript", "tech": ["javascript", "html5"], "url": "https://github.com/bob-fornal/escape-button"},
+    {"name": "escape-button-images", "description": "Curated image groups for use with the escape-button project.", "language": "JavaScript", "tech": ["javascript", "github"], "url": "https://github.com/bob-fornal/escape-button-images"},
+    {"name": "tiny-anchor", "description": "Small navigation tools designed to minimize browser-history footprint.", "language": "JavaScript", "tech": ["javascript", "html5"], "url": "https://github.com/bob-fornal/tiny-anchor"}
+  ],
+  "platforms": [
+    {"name": "LeetCode", "icon": "leetcode", "tagline": "Explore algorithms. Build intuition.", "url": "https://leetcode.com/"},
+    {"name": "CodeChef", "icon": "codechef", "tagline": "Think clearly. Solve creatively.", "url": "https://www.codechef.com/"},
+    {"name": "GeeksforGeeks", "icon": "geeksforgeeks", "tagline": "Learn a concept. Put it to work.", "url": "https://www.geeksforgeeks.org/"},
+    {"name": "HackerRank", "icon": "hackerrank", "tagline": "Practice the craft of problem solving.", "url": "https://www.hackerrank.com/"}
+  ],
+  "links": [
+    {"label": "GitHub", "icon": "github", "url": "https://github.com/bob-fornal"},
+    {"label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/rfornal/"},
+    {"label": "DEV", "icon": "devdotto", "url": "https://dev.to/rfornal"},
+    {"label": "Hashnode", "icon": "hashnode", "url": "https://rfornal.hashnode.dev/"},
+    {"label": "X / Twitter", "icon": "x", "url": "https://twitter.com/rfornal"},
+    {"label": "LeetCode", "icon": "leetcode", "url": "https://leetcode.com/"},
+    {"label": "HackerRank", "icon": "hackerrank", "url": "https://www.hackerrank.com/"}
+  ]
+}
