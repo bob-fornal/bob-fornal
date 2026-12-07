@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="90" viewBox="0 0 170 90" role="img" aria-labelledby="title desc"><title id="title">Visit Hashnode</title><desc id="desc">Static, reduced-motion alternative available. Visit Hashnode</desc><defs>
+        <linearGradient id="warm"><stop stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFD45C"/><stop offset="1" stop-color="#8FD694"/></linearGradient>
+        <radialGradient id="ball" cx=".32" cy=".2" r=".8"><stop stop-color="#FFFFFF"/><stop offset=".45" stop-color="#F3EEE6"/><stop offset=".8" stop-color="#D1C8BA"/><stop offset="1" stop-color="#B7AD9E"/></radialGradient>
+        <radialGradient id="rim"><stop offset=".65" stop-color="#5F574A" stop-opacity="0"/><stop offset="1" stop-color="#5F574A" stop-opacity=".35"/></radialGradient>
+        <linearGradient id="gold"><stop stop-color="#8B581E"/><stop offset=".25" stop-color="#FFD45C"/><stop offset=".48" stop-color="#FFF1A8"/><stop offset=".7" stop-color="#C58D31"/><stop offset="1" stop-color="#FFD45C"/></linearGradient>
+        <linearGradient id="shine"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+        <filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-opacity=".35"/></filter>
+        <filter id="glow" x="-.5" y="-2" width="2" height="5"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <clipPath id="card-clip"><rect width="170" height="90" rx="18"/></clipPath>
+        </defs><style>@font-face{font-family:bricolage-grotesque;font-weight:700;src:url(data:font/woff;base64,d09GRgABAAAAAAe4AA8AAAAACdQAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAHCAAAABYAAAAWABEACUdQT1MAAAcgAAAAIAAAACBEdkx1R1NVQgAAB0AAAAApAAAAKrj6uPRPUy8yAAAByAAAAFEAAABgZupXkFNUQVQAAAdsAAAASgAAAFZkxFO4Y21hcAAAAkAAAABIAAAAXAGDAY1nYXNwAAAHAAAAAAgAAAAIAAAAEGdseWYAAAKcAAAC6AAAA3JiGMmSaGVhZAAAAVgAAAA2AAAANiQKHKBoaGVhAAABkAAAACAAAAAkBkwB7mhtdHgAAAIcAAAAJAAAACQV4AHMbG9jYQAAAogAAAAUAAAAFANWBFttYXhwAAABsAAAABgAAAAgAAwAPm5hbWUAAAWEAAABaAAAAxBTJXHQcG9zdAAABuwAAAATAAAAIP+fADIAAQAAAAEAQo6jlSZfDzz1AAMD6AAAAADbDUujAAAAAOc8jRsAH//yAokCywABAAYAAgAAAAAAAHicY2BkYGBe9O8TAwPTZQZ5BnmmTgagCArgBAByAwQ/eJxjYGRgYOBksGVgYgABRgY0AAAHZgBLeJxjYGFyZdrDwMrAwNTFFMHAwOANoRnjGIwYrYGi3GysLCxMDEwsQDlGBiTgGOITxLCAwYOhmHnRv08MDCwdjBNgaph4maYAKQUGXgD90AsvAAAAApEASQLTAEkCSQAnAn8AJgJFACUCdwBCAncAQgJhACUCIAAfeJxjYGBgYmBgYAZiESDJCKZZGDyANB8DB1CODchOZEhlyGDIZyj+/x8oDuKnAPl5IP7/nf8X/p//f+7/Gf+ngnUjAQBpxxMEAAAAAAAYAG8AsgDzARwBQAFwAbl4nFWSTU8TQRiAZ2a33ZbKltL9gi0t7W5ndy1d2v1qhbbQWqAFq9aAMVoxfsXPmHiQgGDQgwdOQsLBizdP/gMP/gJ/hEcPRhNNvJhYnUXEeNnDZPK8zz7vAAjaAKAdtA8iAKRj6ZgSs8nXjsEf/Q+7uzD9Asb7n9F+/zuM/LxPrgLt1zckIRnkQAUAMYOx69RQqYZcByuZYJDRapRtCQLPc4IgKhhrCotKFrmiBRmWJqfvJpo4PbtaGTc4PTdWVELbx/Kz5wqdqwUqQG3TDBpmnaXBuJZNDaDwgGRbmqizSqOYm1KlcCDMcwmd01OaUTG44q3uRaXVVkfqaVzL3mZHsNSgqVBoYEiWUqpvi4ltBb0Ho8AEIHBg63m+n2ibyHXtmOIe+rmuY1L+H/jiEDaue4XVeXs+PygykeDuOhcxF2DaTLIRLqlLqpUYc9jm1srZrXnctserZf7NT/dleVFdS+RdMR439NSwvjBZaGm+RZZYKKRZEhi+BZlMmtlWEjEBQRRsv47IUlQJa9iPyAShV785n1Wa12qV1Zkxur9Hp7PVhDYSDTwJK1Pdtx9hiHXH8dQQw6rNGzO1O53j2umHbfpkRo9Kyaicnc6JcI6Sucy4jocBBA2iUSUdZADsmM1zLGJsX0HgSYHDzfGNPYphaIHNNZ1eb69Y1J1RhN6/5ibypmgvGs+e9z/9Wu4WutbXI6IMhAPiP1rsiLYGucFC27p0Za84qXsyRIOvTpzCT3f6XyBa7lhd68vfNj4nSur8tyGeCwY1y/OIHj7cCyycWW/ObXTObMwtbLQ0Vx4r57JeosnObPZ6j6u1zd7lzco9te2UOobSdlcuEM8U4UPCt/6U10pJInoA1Uzq6DUwJiIzDt5skvInQ849X8PBB7RazZlWwsPZTt1wbrTq12Yij+iUnclNpspYP1VVy3dZDrvpvIBFeSQuDDFhTp02Cy1Dqec1SR1OiHEpGgrxmfKEs6T/Bk3CnmF4nJVSTU/CQBScLWjqR7h48diT0RgLRUNATyLRiwFjCByMhwpt1YBFt5joj/IXePTXePQXOPtY1MAFs3nt7Lx58153C6CAN+Sg8isAPhgTrLDF3QQ7cPFpcQ4NfFmcR0lVLF5CR8UWL8NX7xYXUFG2VgGbjmexwrpTtdjBqtOw2P3tpdbgOk2LN6jv4AQpRnjBE+6Q4BYZPJRRYpSJ2mQivuuS71E7QEid4c7IpdRH0HjEWLgL4e6Je+J0TD6jR0pec78tHTJ21DhEkSuhr1GMcQNfOgzJhuI7YC5iZSbdQ05ZpGp2kp0Fp6tLvo+AfUpcAY44XxvnuCSa95h32PvxWPQ8pvqOfIdmTYoH8n9nSBCzKhWlxhVZHzXGPpfP2gjPqGKXOnMrNe4DPmNc/3Pm2ZPXrDT1I7Kancx0A77NXSXMt3DKs2lJ3nQJmfVE9UrfLmP6x3SJ+nKLAQ5E3xSXoan5Bvl+eUJ4nGNgZgCD/3MYjBiwAAAqgwHRAAABAAH//wAPAAEAAAAMAAAAAAAAAAIAAQABAAgAAQAAAAEAAAAKABwAHgABREZMVAAIAAQAAAAA//8AAAAAAAB4nGNgZGBg4GJQY9BgYHJx8wlh4MtJLMljkGBgAYoz/P/PAAcAbZcFXQAAAHicHYlBCoAwAMPSCjIQPKhnX+CzBu6m4GDg23yc2yikgSBEYAC2zgNf9/Oqaok5yaicKUuYkYWdltDE3K7OWondXRH8wQ9W8gcwAAA=) format(&#x27;woff&#x27;)}
+text{font-kerning:none;font-variant-ligatures:none;text-rendering:geometricPrecision}
+.smil-still{display:none}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes reveal{0%{opacity:0;transform:translateY(16px)}12%,88%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes grow{0%,8%{transform:scaleY(0)}28%,90%,100%{transform:scaleY(1)}}
+@keyframes shine{0%,30%{transform:translateX(-1500px)}75%,100%{transform:translateX(1500px)}}
+@keyframes flip{0%,35%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}65%{transform:scaleX(1)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.float{animation:float 5s ease-in-out infinite}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+.flip{animation:flip 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.sweep{animation:shine 8s ease-in-out infinite}
+.grow{animation:grow 9s cubic-bezier(.2,.8,.2,1) infinite;transform-box:fill-box;transform-origin:center bottom}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .smil-motion{display:none!important}.smil-still{display:inline!important}
+}
+</style><g clip-path="url(#card-clip)"><rect x=".5" y=".5" width="169" height="89" rx="18" fill="#0F1012" stroke="#26292E"/><g transform="translate(74 15) scale(0.9166666666666666)"><path fill="#86837f" d="M22.351 8.019l-6.37-6.37a5.63 5.63 0 0 0-7.962 0l-6.37 6.37a5.63 5.63 0 0 0 0 7.962l6.37 6.37a5.63 5.63 0 0 0 7.962 0l6.37-6.37a5.63 5.63 0 0 0 0-7.962zM12 15.953a3.953 3.953 0 1 1 0-7.906 3.953 3.953 0 0 1 0 7.906z"/></g><text xml:space="preserve" x="85" y="59" fill="#F3EEE6" font-family="bricolage-grotesque" font-size="13" font-weight="700" text-anchor="middle" >Hashnode</text><path class="pulse" d="M51 74h68" stroke="#FFD45C" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/></g></svg>
