@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="90" viewBox="0 0 170 90" role="img" aria-labelledby="title desc"><title id="title">Visit X / Twitter</title><desc id="desc">Static, reduced-motion alternative available. Visit X / Twitter</desc><defs>
+        <linearGradient id="warm"><stop stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFD45C"/><stop offset="1" stop-color="#8FD694"/></linearGradient>
+        <radialGradient id="ball" cx=".32" cy=".2" r=".8"><stop stop-color="#FFFFFF"/><stop offset=".45" stop-color="#F3EEE6"/><stop offset=".8" stop-color="#D1C8BA"/><stop offset="1" stop-color="#B7AD9E"/></radialGradient>
+        <radialGradient id="rim"><stop offset=".65" stop-color="#5F574A" stop-opacity="0"/><stop offset="1" stop-color="#5F574A" stop-opacity=".35"/></radialGradient>
+        <linearGradient id="gold"><stop stop-color="#8B581E"/><stop offset=".25" stop-color="#FFD45C"/><stop offset=".48" stop-color="#FFF1A8"/><stop offset=".7" stop-color="#C58D31"/><stop offset="1" stop-color="#FFD45C"/></linearGradient>
+        <linearGradient id="shine"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+        <filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-opacity=".35"/></filter>
+        <filter id="glow" x="-.5" y="-2" width="2" height="5"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <clipPath id="card-clip"><rect width="170" height="90" rx="18"/></clipPath>
+        </defs><style>@font-face{font-family:bricolage-grotesque;font-weight:700;src:url(data:font/woff;base64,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) format(&#x27;woff&#x27;)}
+text{font-kerning:none;font-variant-ligatures:none;text-rendering:geometricPrecision}
+.smil-still{display:none}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes reveal{0%{opacity:0;transform:translateY(16px)}12%,88%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes grow{0%,8%{transform:scaleY(0)}28%,90%,100%{transform:scaleY(1)}}
+@keyframes shine{0%,30%{transform:translateX(-1500px)}75%,100%{transform:translateX(1500px)}}
+@keyframes flip{0%,35%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}65%{transform:scaleX(1)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.float{animation:float 5s ease-in-out infinite}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+.flip{animation:flip 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.sweep{animation:shine 8s ease-in-out infinite}
+.grow{animation:grow 9s cubic-bezier(.2,.8,.2,1) infinite;transform-box:fill-box;transform-origin:center bottom}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .smil-motion{display:none!important}.smil-still{display:inline!important}
+}</style><g clip-path="url(#card-clip)"><rect x=".5" y=".5" width="169" height="89" rx="18" fill="#0F1012" stroke="#26292E"/><g transform="translate(74 15) scale(0.9166666666666666)"><path fill="#86837f" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></g><text xml:space="preserve" x="85" y="59" fill="#F3EEE6" font-family="bricolage-grotesque" font-size="13" font-weight="700" text-anchor="middle" >X / Twitter</text><path class="pulse" d="M51 74h68" stroke="#FF8A3D" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/></g></svg>

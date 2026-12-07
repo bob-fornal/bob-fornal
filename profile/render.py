@@ -344,6 +344,7 @@ class Card:
             css += ANIM_CSS + "".join(self.css) + REDUCED_CSS
         else:
             css += ".smil-still{display:inline}"
+        css = "\n".join(line.rstrip() for line in css.splitlines())
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" '
                f'viewBox="0 0 {self.width} {self.height}" role="img" aria-labelledby="title desc">'
                f'<title id="title">{esc(self.title)}</title>'
